@@ -151,15 +151,6 @@ footer li{margin:6px 0}
 footer .legal{border-top:1px solid #545548;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#9d998b;font-size:.85rem}
 @media (max-width:760px){footer .cols{grid-template-columns:1fr}}
 
-/* footer = her email signature: Segoe UI, soft gray on white */
-footer{background:#fff;color:#595959;border-top:1px solid var(--line);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
-footer .sig{font-size:1.2rem;line-height:1.45;color:#595959}
-footer .sig-pr{display:flex;align-items:center;gap:.45em}
-footer .sig-pr svg{width:1em;height:1em;flex:none}
-footer .sig a{color:#595959;text-decoration:none}
-footer .sig a:hover{text-decoration:underline}
-footer .legal{border-top-color:#e6e3dc;color:#8a8a8a}
-
 /* phone bottom bar */
 .mbar{display:none}
 @media (max-width:640px){
