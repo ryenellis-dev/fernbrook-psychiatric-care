@@ -163,3 +163,9 @@ footer .legal{border-top:1px solid #545548;margin-top:40px;padding-top:20px;disp
 .rise{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .rise.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.btn{transition:none}}
+
+/* bottom notice band */
+footer.notice{background:#5b6461;color:#d9ddd6;padding:44px 0 48px;text-align:center;border-top:1px solid #6c7571}
+footer.notice h4{font:700 1rem/1.3 var(--sans);letter-spacing:0;text-transform:none;color:#fff;margin:0 0 14px}
+footer.notice p{max-width:1000px;margin:0 auto;font-size:.95rem;line-height:1.7}
+footer.notice a{color:#fff;text-decoration:underline;text-underline-offset:3px}
